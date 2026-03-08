@@ -1,0 +1,7 @@
+Jan 12 15:24:01 server1 sshd[12345]: Failed password for root from 192.0.2.10 port 22 ssh2
+Jan 12 15:25:10 server1 sshd[12346]: Failed password for guest from 198.51.100.5 port 22 ssh2
+Jan 12 15:26:44 server1 sshd[12347]: Accepted password for admin from 203.0.113.7 port 22 ssh2
+Jan 15 09:11:03 server1 sshd[12348]: Failed password for root from 192.0.2.10 port 22 ssh2
+Jan 18 21:05:55 server1 sshd[12349]: Invalid user test from 198.51.100.5 port 22
+Jan 25 11:22:18 server1 sshd[12350]: Failed password for guest from 198.51.100.5 port 22 ssh2
+Jan 28 18:31:42 server1 sshd[12351]: Failed password for root from 192.0.2.10 port 22 ssh2

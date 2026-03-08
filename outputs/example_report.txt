@@ -1,0 +1,9 @@
+Total events: 4
+
+By user:
+- root: 3
+- guest: 1
+
+By IP address:
+- 192.0.2.10: 3
+- 198.51.100.5: 1

@@ -1,0 +1,5 @@
+__pycache__/
+outputs/*
+!outputs/example_report.txt
+*.log
+!sample_logs/auth.log
